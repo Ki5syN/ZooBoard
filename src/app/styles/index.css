@@ -1,0 +1,8 @@
+[data-theme] {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-color: var(--bg-page);
+  font-family: "Rubik", sans-serif;
+  color: var(--text-main);
+}

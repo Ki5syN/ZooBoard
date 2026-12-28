@@ -1,0 +1,22 @@
+.cart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 400px;
+  padding: 15px;
+  font-size: 15px;
+  border: 2px solid var(--accent);
+  border-radius: 20px;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+.cart__text {
+  text-align: center;
+  text-wrap: pretty;
+  line-height: 1.5;
+}
+
+.cart__img {
+  width: 100px;
+}

@@ -1,0 +1,27 @@
+:root {
+  --color-blue-light: #0078cd;
+  --color-blue-main: #00528c;
+  --color-blue-dark: #002a48;
+
+  --color-yellow-light: #fceed5;
+  --color-yellow-main: #f1d092;
+  --color-yellow-dark: #eec77e;
+
+  --text-color-light: #ebeeef;
+  --text-color-dark: #00171f;
+}
+
+:root,
+[data-theme="light"] {
+  --bg-page: var(--color-yellow-dark);
+  --bg-card: var(--color-yellow-main);
+  --text-main: var(--text-color-dark);
+  --accent: var(--color-blue-main);
+}
+
+[data-theme="dark"] {
+  --bg-page: var(--color-blue-dark);
+  --bg-card: var(--color-blue-main);
+  --text-main: var(--text-color-light);
+  --accent: var(--color-yellow-main);
+}

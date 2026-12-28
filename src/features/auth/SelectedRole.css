@@ -1,0 +1,71 @@
+.selectedRole {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.selectedRole__select,
+.selectedRole__btn {
+  padding: 6px 12px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.selectedRole__select {
+  appearance: base-select;
+}
+
+.selectedRole__select::picker(select) {
+  appearance: base-select;
+  margin-top: 4px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+.selectedRole__select:hover,
+.selectedRole__btn:hover {
+  background-color: color-mix(in srgb, var(--accent) 18%, var(--bg-page));
+}
+
+.selectedRole__select:focus-visible,
+.selectedRole__btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.selectedRole__option {
+  padding: 6px 10px;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+.selectedRole__option::checkmark {
+  display: none;
+}
+
+.selectedRole__option[data-active="true"] {
+  background-color: color-mix(in srgb, var(--accent) 22%, transparent);
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.selectedRole__option:hover,
+.selectedRole__option:focus,
+.selectedRole__option:focus-visible {
+  background-color: var(--accent);
+  color: var(--color-blue-dark);
+  outline: none;
+}
