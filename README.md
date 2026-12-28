@@ -14,4 +14,4 @@
 
 # Инструменты
 
-`React` · `TypeScript` · `Vite` · `React Router` · `ESLint`
+`React` · `TypeScript` · `Vite` · `ESLint`
